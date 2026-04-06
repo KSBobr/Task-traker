@@ -129,7 +129,7 @@ fun MainScreen(factory: ViewModelProvider.Factory) {
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text(selectedSpace?.name ?: "Hierarchical Task Tracker") },
+                title = { Text(selectedSpace?.name ?: "Best Task Tracker") },
                 navigationIcon = {
                     if (selectedSpace != null) {
                         TextButton(onClick = { selectedSpace = null }) {
